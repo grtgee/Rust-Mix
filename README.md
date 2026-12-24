@@ -7,7 +7,7 @@
   </tr>
   <tr>
     <td><img src="screenshots/v3.9-03-channel-controls.png" alt="Rust Mix v3.9 channel controls" width="480"></td>
-    <td><img src="screenshots/screenshots/v3.9-14-settings.png" alt="Rust VBN v3.9 settings" width="480"></td>
+    <td><img src="screenshots/v3.9-14-settings.png" alt="Rust VBN v3.9 settings" width="480"></td>
   </tr>
 </table>
 
