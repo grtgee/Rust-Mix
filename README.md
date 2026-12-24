@@ -1,5 +1,16 @@
 # Rust Mix
 
+<table align="center">
+  <tr>
+    <td><img src="screenshots/v3.9-01-rustmix.png" alt="Rust Mix v3.9 main mixer" width="480"></td>
+    <td><img src="screenshots/v3.9-02-rustvbn.png" alt="Rust VBN v3.9 network mixer" width="480"></td>
+  </tr>
+  <tr>
+    <td><img src="screenshots/v3.9-03-channel-controls.png" alt="Rust Mix v3.9 channel controls" width="480"></td>
+    <td><img src="screenshots/v3.9-04-settings.png" alt="Rust VBN v3.9 settings" width="480"></td>
+  </tr>
+</table>
+
 ## Choose a language / Выберите язык / Selecciona un idioma / 选择语言 / Escolha um idioma / Sprache wählen / 言語を選択 / 언어 선택
 
 Click a language to expand its description.
