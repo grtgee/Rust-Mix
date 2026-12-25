@@ -207,19 +207,19 @@ Rust Mix는 Rust로 작성된 Windows 오디오 믹서입니다. 하나의 데�
 
 ## RustMix UltraLite
 
-**English:** RustMix UltraLite is a separate lightweight build for users who want a more compact alternative. Find RustMixUltraLite.exe on the [GitHub Releases page](https://github.com/grtgee/Rust-Mix/releases).
+**English:** RustMix UltraLite is a separate lightweight build for users who want a more compact alternative. Find RustMixUltraLite.exe on the [GitHub Releases page](https://github.com/grtgee/Rust-Mix/releases/tag/v1.0.0).
 
-**Русский:** RustMix UltraLite — отдельная облегчённая сборка для тех, кому нужен более компактный вариант. Файл RustMixUltraLite.exe находится на странице [GitHub Releases](https://github.com/grtgee/Rust-Mix/releases).
+**Русский:** RustMix UltraLite — отдельная облегчённая сборка для тех, кому нужен более компактный вариант. Файл RustMixUltraLite.exe находится на странице [GitHub Releases](https://github.com/grtgee/Rust-Mix/releases/tag/v1.0.0).
 
-**Español:** RustMix UltraLite es una compilación ligera e independiente para quienes prefieren una alternativa más compacta. Encuentra RustMixUltraLite.exe en [GitHub Releases](https://github.com/grtgee/Rust-Mix/releases).
+**Español:** RustMix UltraLite es una compilación ligera e independiente para quienes prefieren una alternativa más compacta. Encuentra RustMixUltraLite.exe en [GitHub Releases](https://github.com/grtgee/Rust-Mix/releases/tag/v1.0.0).
 
-**中文：** RustMix UltraLite 是一个独立的轻量构建版本，适合需要更精简选择的用户。可在 [GitHub Releases](https://github.com/grtgee/Rust-Mix/releases) 下载 RustMixUltraLite.exe。
+**中文：** RustMix UltraLite 是一个独立的轻量构建版本，适合需要更精简选择的用户。可在 [GitHub Releases](https://github.com/grtgee/Rust-Mix/releases/tag/v1.0.0) 下载 RustMixUltraLite.exe。
 
-**Português:** RustMix UltraLite é uma compilação leve e separada para quem prefere uma alternativa mais compacta. Encontre RustMixUltraLite.exe em [GitHub Releases](https://github.com/grtgee/Rust-Mix/releases).
+**Português:** RustMix UltraLite é uma compilação leve e separada para quem prefere uma alternativa mais compacta. Encontre RustMixUltraLite.exe em [GitHub Releases](https://github.com/grtgee/Rust-Mix/releases/tag/v1.0.0).
 
-**Deutsch:** RustMix UltraLite ist eine separate, schlanke Version für alle, die eine kompaktere Alternative möchten. RustMixUltraLite.exe findest du auf [GitHub Releases](https://github.com/grtgee/Rust-Mix/releases).
+**Deutsch:** RustMix UltraLite ist eine separate, schlanke Version für alle, die eine kompaktere Alternative möchten. RustMixUltraLite.exe findest du auf [GitHub Releases](https://github.com/grtgee/Rust-Mix/releases/tag/v1.0.0).
 
-**日本語：** RustMix UltraLite は、よりコンパクトな選択肢を求める方向けの独立した軽量ビルドです。RustMixUltraLite.exe は [GitHub Releases](https://github.com/grtgee/Rust-Mix/releases) から入手できます。
+**日本語：** RustMix UltraLite は、よりコンパクトな選択肢を求める方向けの独立した軽量ビルドです。RustMixUltraLite.exe は [GitHub Releases](https://github.com/grtgee/Rust-Mix/releases/tag/v1.0.0) から入手できます。
 
-**한국어:** RustMix UltraLite는 더 간결한 대안을 원하는 사용자를 위한 별도의 경량 빌드입니다. RustMixUltraLite.exe는 [GitHub Releases](https://github.com/grtgee/Rust-Mix/releases)에서 받을 수 있습니다.
+**한국어:** RustMix UltraLite는 더 간결한 대안을 원하는 사용자를 위한 별도의 경량 빌드입니다. RustMixUltraLite.exe는 [GitHub Releases](https://github.com/grtgee/Rust-Mix/releases/tag/v1.0.0)에서 받을 수 있습니다.
 
